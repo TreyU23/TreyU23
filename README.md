@@ -12,9 +12,6 @@ I'm a high school student who likes writing software, especially software that h
 ### [Live-Desktop](https://github.com/TreyU23/Live-Desktop)
 A desktop assistant with a React frontend and a Java/Spring Boot backend. It connects to OpenAI and works with the system through PowerShell and Windows APIs. A persistent PowerShell worker and cached system snapshots keep it from spawning a new process for every request. It's my main personal project right now.
 
-### [SubsystemManager](https://github.com/TreyU23/SubsystemManager)
-A Gradle project for managing robot subsystems. I fixed a handful of bugs in it and wrote its README.
-
 ### ExampleBots
 A group of minimal WPILib projects for bringing up a new robot: checking motor wiring, running a basic drivetrain, testing joystick controls, and debugging.
 
